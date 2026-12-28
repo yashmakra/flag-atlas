@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flag Atlas</string>
+    <string name="browser_unavailable">No browser is available to open this link.</string>
+    <string name="save_unavailable">Couldn’t save this file.</string>
+    <string name="save_success">File saved.</string>
+</resources>

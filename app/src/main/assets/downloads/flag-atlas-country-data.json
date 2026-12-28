@@ -1,0 +1,1759 @@
+[
+  {
+    "code": "AF",
+    "codeThree": "AFG",
+    "name": "Afghanistan",
+    "region": "Asia",
+    "capitals": [
+      "Kabul"
+    ]
+  },
+  {
+    "code": "AL",
+    "codeThree": "ALB",
+    "name": "Albania",
+    "region": "Europe",
+    "capitals": [
+      "Tirana"
+    ]
+  },
+  {
+    "code": "DZ",
+    "codeThree": "DZA",
+    "name": "Algeria",
+    "region": "Africa",
+    "capitals": [
+      "Algiers"
+    ]
+  },
+  {
+    "code": "AD",
+    "codeThree": "AND",
+    "name": "Andorra",
+    "region": "Europe",
+    "capitals": [
+      "Andorra la Vella"
+    ]
+  },
+  {
+    "code": "AO",
+    "codeThree": "AGO",
+    "name": "Angola",
+    "region": "Africa",
+    "capitals": [
+      "Luanda"
+    ]
+  },
+  {
+    "code": "AG",
+    "codeThree": "ATG",
+    "name": "Antigua and Barbuda",
+    "region": "North America",
+    "capitals": [
+      "Saint John's"
+    ]
+  },
+  {
+    "code": "AR",
+    "codeThree": "ARG",
+    "name": "Argentina",
+    "region": "South America",
+    "capitals": [
+      "Buenos Aires"
+    ]
+  },
+  {
+    "code": "AM",
+    "codeThree": "ARM",
+    "name": "Armenia",
+    "region": "Asia",
+    "capitals": [
+      "Yerevan"
+    ]
+  },
+  {
+    "code": "AU",
+    "codeThree": "AUS",
+    "name": "Australia",
+    "region": "Oceania",
+    "capitals": [
+      "Canberra"
+    ]
+  },
+  {
+    "code": "AT",
+    "codeThree": "AUT",
+    "name": "Austria",
+    "region": "Europe",
+    "capitals": [
+      "Vienna"
+    ]
+  },
+  {
+    "code": "AZ",
+    "codeThree": "AZE",
+    "name": "Azerbaijan",
+    "region": "Asia",
+    "capitals": [
+      "Baku"
+    ]
+  },
+  {
+    "code": "BS",
+    "codeThree": "BHS",
+    "name": "Bahamas",
+    "region": "North America",
+    "capitals": [
+      "Nassau"
+    ]
+  },
+  {
+    "code": "BH",
+    "codeThree": "BHR",
+    "name": "Bahrain",
+    "region": "Asia",
+    "capitals": [
+      "Manama"
+    ]
+  },
+  {
+    "code": "BD",
+    "codeThree": "BGD",
+    "name": "Bangladesh",
+    "region": "Asia",
+    "capitals": [
+      "Dhaka"
+    ]
+  },
+  {
+    "code": "BB",
+    "codeThree": "BRB",
+    "name": "Barbados",
+    "region": "North America",
+    "capitals": [
+      "Bridgetown"
+    ]
+  },
+  {
+    "code": "BY",
+    "codeThree": "BLR",
+    "name": "Belarus",
+    "region": "Europe",
+    "capitals": [
+      "Minsk"
+    ]
+  },
+  {
+    "code": "BE",
+    "codeThree": "BEL",
+    "name": "Belgium",
+    "region": "Europe",
+    "capitals": [
+      "Brussels"
+    ]
+  },
+  {
+    "code": "BZ",
+    "codeThree": "BLZ",
+    "name": "Belize",
+    "region": "North America",
+    "capitals": [
+      "Belmopan"
+    ]
+  },
+  {
+    "code": "BJ",
+    "codeThree": "BEN",
+    "name": "Benin",
+    "region": "Africa",
+    "capitals": [
+      "Porto-Novo"
+    ]
+  },
+  {
+    "code": "BT",
+    "codeThree": "BTN",
+    "name": "Bhutan",
+    "region": "Asia",
+    "capitals": [
+      "Thimphu"
+    ]
+  },
+  {
+    "code": "BO",
+    "codeThree": "BOL",
+    "name": "Bolivia",
+    "region": "South America",
+    "capitals": [
+      "Sucre"
+    ]
+  },
+  {
+    "code": "BA",
+    "codeThree": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "region": "Europe",
+    "capitals": [
+      "Sarajevo"
+    ]
+  },
+  {
+    "code": "BW",
+    "codeThree": "BWA",
+    "name": "Botswana",
+    "region": "Africa",
+    "capitals": [
+      "Gaborone"
+    ]
+  },
+  {
+    "code": "BR",
+    "codeThree": "BRA",
+    "name": "Brazil",
+    "region": "South America",
+    "capitals": [
+      "Brasília"
+    ]
+  },
+  {
+    "code": "BN",
+    "codeThree": "BRN",
+    "name": "Brunei",
+    "region": "Asia",
+    "capitals": [
+      "Bandar Seri Begawan"
+    ]
+  },
+  {
+    "code": "BG",
+    "codeThree": "BGR",
+    "name": "Bulgaria",
+    "region": "Europe",
+    "capitals": [
+      "Sofia"
+    ]
+  },
+  {
+    "code": "BF",
+    "codeThree": "BFA",
+    "name": "Burkina Faso",
+    "region": "Africa",
+    "capitals": [
+      "Ouagadougou"
+    ]
+  },
+  {
+    "code": "BI",
+    "codeThree": "BDI",
+    "name": "Burundi",
+    "region": "Africa",
+    "capitals": [
+      "Gitega"
+    ]
+  },
+  {
+    "code": "KH",
+    "codeThree": "KHM",
+    "name": "Cambodia",
+    "region": "Asia",
+    "capitals": [
+      "Phnom Penh"
+    ]
+  },
+  {
+    "code": "CM",
+    "codeThree": "CMR",
+    "name": "Cameroon",
+    "region": "Africa",
+    "capitals": [
+      "Yaoundé"
+    ]
+  },
+  {
+    "code": "CA",
+    "codeThree": "CAN",
+    "name": "Canada",
+    "region": "North America",
+    "capitals": [
+      "Ottawa"
+    ]
+  },
+  {
+    "code": "CV",
+    "codeThree": "CPV",
+    "name": "Cape Verde",
+    "region": "Africa",
+    "capitals": [
+      "Praia"
+    ]
+  },
+  {
+    "code": "CF",
+    "codeThree": "CAF",
+    "name": "Central African Republic",
+    "region": "Africa",
+    "capitals": [
+      "Bangui"
+    ]
+  },
+  {
+    "code": "TD",
+    "codeThree": "TCD",
+    "name": "Chad",
+    "region": "Africa",
+    "capitals": [
+      "N'Djamena"
+    ]
+  },
+  {
+    "code": "CL",
+    "codeThree": "CHL",
+    "name": "Chile",
+    "region": "South America",
+    "capitals": [
+      "Santiago"
+    ]
+  },
+  {
+    "code": "CN",
+    "codeThree": "CHN",
+    "name": "China",
+    "region": "Asia",
+    "capitals": [
+      "Beijing"
+    ]
+  },
+  {
+    "code": "CO",
+    "codeThree": "COL",
+    "name": "Colombia",
+    "region": "South America",
+    "capitals": [
+      "Bogotá"
+    ]
+  },
+  {
+    "code": "KM",
+    "codeThree": "COM",
+    "name": "Comoros",
+    "region": "Africa",
+    "capitals": [
+      "Moroni"
+    ]
+  },
+  {
+    "code": "CG",
+    "codeThree": "COG",
+    "name": "Congo",
+    "region": "Africa",
+    "capitals": [
+      "Brazzaville"
+    ]
+  },
+  {
+    "code": "CR",
+    "codeThree": "CRI",
+    "name": "Costa Rica",
+    "region": "North America",
+    "capitals": [
+      "San José"
+    ]
+  },
+  {
+    "code": "HR",
+    "codeThree": "HRV",
+    "name": "Croatia",
+    "region": "Europe",
+    "capitals": [
+      "Zagreb"
+    ]
+  },
+  {
+    "code": "CU",
+    "codeThree": "CUB",
+    "name": "Cuba",
+    "region": "North America",
+    "capitals": [
+      "Havana"
+    ]
+  },
+  {
+    "code": "CY",
+    "codeThree": "CYP",
+    "name": "Cyprus",
+    "region": "Europe",
+    "capitals": [
+      "Nicosia"
+    ]
+  },
+  {
+    "code": "CZ",
+    "codeThree": "CZE",
+    "name": "Czechia",
+    "region": "Europe",
+    "capitals": [
+      "Prague"
+    ]
+  },
+  {
+    "code": "DK",
+    "codeThree": "DNK",
+    "name": "Denmark",
+    "region": "Europe",
+    "capitals": [
+      "Copenhagen"
+    ]
+  },
+  {
+    "code": "DJ",
+    "codeThree": "DJI",
+    "name": "Djibouti",
+    "region": "Africa",
+    "capitals": [
+      "Djibouti"
+    ]
+  },
+  {
+    "code": "DM",
+    "codeThree": "DMA",
+    "name": "Dominica",
+    "region": "North America",
+    "capitals": [
+      "Roseau"
+    ]
+  },
+  {
+    "code": "DO",
+    "codeThree": "DOM",
+    "name": "Dominican Republic",
+    "region": "North America",
+    "capitals": [
+      "Santo Domingo"
+    ]
+  },
+  {
+    "code": "CD",
+    "codeThree": "COD",
+    "name": "DR Congo",
+    "region": "Africa",
+    "capitals": [
+      "Kinshasa"
+    ]
+  },
+  {
+    "code": "EC",
+    "codeThree": "ECU",
+    "name": "Ecuador",
+    "region": "South America",
+    "capitals": [
+      "Quito"
+    ]
+  },
+  {
+    "code": "EG",
+    "codeThree": "EGY",
+    "name": "Egypt",
+    "region": "Africa",
+    "capitals": [
+      "Cairo"
+    ]
+  },
+  {
+    "code": "SV",
+    "codeThree": "SLV",
+    "name": "El Salvador",
+    "region": "North America",
+    "capitals": [
+      "San Salvador"
+    ]
+  },
+  {
+    "code": "GQ",
+    "codeThree": "GNQ",
+    "name": "Equatorial Guinea",
+    "region": "Africa",
+    "capitals": [
+      "Ciudad de la Paz"
+    ]
+  },
+  {
+    "code": "ER",
+    "codeThree": "ERI",
+    "name": "Eritrea",
+    "region": "Africa",
+    "capitals": [
+      "Asmara"
+    ]
+  },
+  {
+    "code": "EE",
+    "codeThree": "EST",
+    "name": "Estonia",
+    "region": "Europe",
+    "capitals": [
+      "Tallinn"
+    ]
+  },
+  {
+    "code": "SZ",
+    "codeThree": "SWZ",
+    "name": "Eswatini",
+    "region": "Africa",
+    "capitals": [
+      "Lobamba"
+    ]
+  },
+  {
+    "code": "ET",
+    "codeThree": "ETH",
+    "name": "Ethiopia",
+    "region": "Africa",
+    "capitals": [
+      "Addis Ababa"
+    ]
+  },
+  {
+    "code": "FJ",
+    "codeThree": "FJI",
+    "name": "Fiji",
+    "region": "Oceania",
+    "capitals": [
+      "Suva"
+    ]
+  },
+  {
+    "code": "FI",
+    "codeThree": "FIN",
+    "name": "Finland",
+    "region": "Europe",
+    "capitals": [
+      "Helsinki"
+    ]
+  },
+  {
+    "code": "FR",
+    "codeThree": "FRA",
+    "name": "France",
+    "region": "Europe",
+    "capitals": [
+      "Paris"
+    ]
+  },
+  {
+    "code": "GA",
+    "codeThree": "GAB",
+    "name": "Gabon",
+    "region": "Africa",
+    "capitals": [
+      "Libreville"
+    ]
+  },
+  {
+    "code": "GM",
+    "codeThree": "GMB",
+    "name": "Gambia",
+    "region": "Africa",
+    "capitals": [
+      "Banjul"
+    ]
+  },
+  {
+    "code": "GE",
+    "codeThree": "GEO",
+    "name": "Georgia",
+    "region": "Asia",
+    "capitals": [
+      "Tbilisi"
+    ]
+  },
+  {
+    "code": "DE",
+    "codeThree": "DEU",
+    "name": "Germany",
+    "region": "Europe",
+    "capitals": [
+      "Berlin"
+    ]
+  },
+  {
+    "code": "GH",
+    "codeThree": "GHA",
+    "name": "Ghana",
+    "region": "Africa",
+    "capitals": [
+      "Accra"
+    ]
+  },
+  {
+    "code": "GR",
+    "codeThree": "GRC",
+    "name": "Greece",
+    "region": "Europe",
+    "capitals": [
+      "Athens"
+    ]
+  },
+  {
+    "code": "GD",
+    "codeThree": "GRD",
+    "name": "Grenada",
+    "region": "North America",
+    "capitals": [
+      "St. George's"
+    ]
+  },
+  {
+    "code": "GT",
+    "codeThree": "GTM",
+    "name": "Guatemala",
+    "region": "North America",
+    "capitals": [
+      "Guatemala City"
+    ]
+  },
+  {
+    "code": "GN",
+    "codeThree": "GIN",
+    "name": "Guinea",
+    "region": "Africa",
+    "capitals": [
+      "Conakry"
+    ]
+  },
+  {
+    "code": "GW",
+    "codeThree": "GNB",
+    "name": "Guinea-Bissau",
+    "region": "Africa",
+    "capitals": [
+      "Bissau"
+    ]
+  },
+  {
+    "code": "GY",
+    "codeThree": "GUY",
+    "name": "Guyana",
+    "region": "South America",
+    "capitals": [
+      "Georgetown"
+    ]
+  },
+  {
+    "code": "HT",
+    "codeThree": "HTI",
+    "name": "Haiti",
+    "region": "North America",
+    "capitals": [
+      "Port-au-Prince"
+    ]
+  },
+  {
+    "code": "HN",
+    "codeThree": "HND",
+    "name": "Honduras",
+    "region": "North America",
+    "capitals": [
+      "Tegucigalpa"
+    ]
+  },
+  {
+    "code": "HU",
+    "codeThree": "HUN",
+    "name": "Hungary",
+    "region": "Europe",
+    "capitals": [
+      "Budapest"
+    ]
+  },
+  {
+    "code": "IS",
+    "codeThree": "ISL",
+    "name": "Iceland",
+    "region": "Europe",
+    "capitals": [
+      "Reykjavik"
+    ]
+  },
+  {
+    "code": "IN",
+    "codeThree": "IND",
+    "name": "India",
+    "region": "Asia",
+    "capitals": [
+      "New Delhi"
+    ]
+  },
+  {
+    "code": "ID",
+    "codeThree": "IDN",
+    "name": "Indonesia",
+    "region": "Asia",
+    "capitals": [
+      "Jakarta"
+    ]
+  },
+  {
+    "code": "IR",
+    "codeThree": "IRN",
+    "name": "Iran",
+    "region": "Asia",
+    "capitals": [
+      "Tehran"
+    ]
+  },
+  {
+    "code": "IQ",
+    "codeThree": "IRQ",
+    "name": "Iraq",
+    "region": "Asia",
+    "capitals": [
+      "Baghdad"
+    ]
+  },
+  {
+    "code": "IE",
+    "codeThree": "IRL",
+    "name": "Ireland",
+    "region": "Europe",
+    "capitals": [
+      "Dublin"
+    ]
+  },
+  {
+    "code": "IL",
+    "codeThree": "ISR",
+    "name": "Israel",
+    "region": "Asia",
+    "capitals": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "code": "IT",
+    "codeThree": "ITA",
+    "name": "Italy",
+    "region": "Europe",
+    "capitals": [
+      "Rome"
+    ]
+  },
+  {
+    "code": "CI",
+    "codeThree": "CIV",
+    "name": "Ivory Coast",
+    "region": "Africa",
+    "capitals": [
+      "Yamoussoukro"
+    ]
+  },
+  {
+    "code": "JM",
+    "codeThree": "JAM",
+    "name": "Jamaica",
+    "region": "North America",
+    "capitals": [
+      "Kingston"
+    ]
+  },
+  {
+    "code": "JP",
+    "codeThree": "JPN",
+    "name": "Japan",
+    "region": "Asia",
+    "capitals": [
+      "Tokyo"
+    ]
+  },
+  {
+    "code": "JO",
+    "codeThree": "JOR",
+    "name": "Jordan",
+    "region": "Asia",
+    "capitals": [
+      "Amman"
+    ]
+  },
+  {
+    "code": "KZ",
+    "codeThree": "KAZ",
+    "name": "Kazakhstan",
+    "region": "Asia",
+    "capitals": [
+      "Astana"
+    ]
+  },
+  {
+    "code": "KE",
+    "codeThree": "KEN",
+    "name": "Kenya",
+    "region": "Africa",
+    "capitals": [
+      "Nairobi"
+    ]
+  },
+  {
+    "code": "KI",
+    "codeThree": "KIR",
+    "name": "Kiribati",
+    "region": "Oceania",
+    "capitals": [
+      "South Tarawa"
+    ]
+  },
+  {
+    "code": "KW",
+    "codeThree": "KWT",
+    "name": "Kuwait",
+    "region": "Asia",
+    "capitals": [
+      "Kuwait City"
+    ]
+  },
+  {
+    "code": "KG",
+    "codeThree": "KGZ",
+    "name": "Kyrgyzstan",
+    "region": "Asia",
+    "capitals": [
+      "Bishkek"
+    ]
+  },
+  {
+    "code": "LA",
+    "codeThree": "LAO",
+    "name": "Laos",
+    "region": "Asia",
+    "capitals": [
+      "Vientiane"
+    ]
+  },
+  {
+    "code": "LV",
+    "codeThree": "LVA",
+    "name": "Latvia",
+    "region": "Europe",
+    "capitals": [
+      "Riga"
+    ]
+  },
+  {
+    "code": "LB",
+    "codeThree": "LBN",
+    "name": "Lebanon",
+    "region": "Asia",
+    "capitals": [
+      "Beirut"
+    ]
+  },
+  {
+    "code": "LS",
+    "codeThree": "LSO",
+    "name": "Lesotho",
+    "region": "Africa",
+    "capitals": [
+      "Maseru"
+    ]
+  },
+  {
+    "code": "LR",
+    "codeThree": "LBR",
+    "name": "Liberia",
+    "region": "Africa",
+    "capitals": [
+      "Monrovia"
+    ]
+  },
+  {
+    "code": "LY",
+    "codeThree": "LBY",
+    "name": "Libya",
+    "region": "Africa",
+    "capitals": [
+      "Tripoli"
+    ]
+  },
+  {
+    "code": "LI",
+    "codeThree": "LIE",
+    "name": "Liechtenstein",
+    "region": "Europe",
+    "capitals": [
+      "Vaduz"
+    ]
+  },
+  {
+    "code": "LT",
+    "codeThree": "LTU",
+    "name": "Lithuania",
+    "region": "Europe",
+    "capitals": [
+      "Vilnius"
+    ]
+  },
+  {
+    "code": "LU",
+    "codeThree": "LUX",
+    "name": "Luxembourg",
+    "region": "Europe",
+    "capitals": [
+      "Luxembourg"
+    ]
+  },
+  {
+    "code": "MG",
+    "codeThree": "MDG",
+    "name": "Madagascar",
+    "region": "Africa",
+    "capitals": [
+      "Antananarivo"
+    ]
+  },
+  {
+    "code": "MW",
+    "codeThree": "MWI",
+    "name": "Malawi",
+    "region": "Africa",
+    "capitals": [
+      "Lilongwe"
+    ]
+  },
+  {
+    "code": "MY",
+    "codeThree": "MYS",
+    "name": "Malaysia",
+    "region": "Asia",
+    "capitals": [
+      "Kuala Lumpur"
+    ]
+  },
+  {
+    "code": "MV",
+    "codeThree": "MDV",
+    "name": "Maldives",
+    "region": "Asia",
+    "capitals": [
+      "Malé"
+    ]
+  },
+  {
+    "code": "ML",
+    "codeThree": "MLI",
+    "name": "Mali",
+    "region": "Africa",
+    "capitals": [
+      "Bamako"
+    ]
+  },
+  {
+    "code": "MT",
+    "codeThree": "MLT",
+    "name": "Malta",
+    "region": "Europe",
+    "capitals": [
+      "Valletta"
+    ]
+  },
+  {
+    "code": "MH",
+    "codeThree": "MHL",
+    "name": "Marshall Islands",
+    "region": "Oceania",
+    "capitals": [
+      "Majuro"
+    ]
+  },
+  {
+    "code": "MR",
+    "codeThree": "MRT",
+    "name": "Mauritania",
+    "region": "Africa",
+    "capitals": [
+      "Nouakchott"
+    ]
+  },
+  {
+    "code": "MU",
+    "codeThree": "MUS",
+    "name": "Mauritius",
+    "region": "Africa",
+    "capitals": [
+      "Port Louis"
+    ]
+  },
+  {
+    "code": "MX",
+    "codeThree": "MEX",
+    "name": "Mexico",
+    "region": "North America",
+    "capitals": [
+      "Mexico City"
+    ]
+  },
+  {
+    "code": "FM",
+    "codeThree": "FSM",
+    "name": "Micronesia",
+    "region": "Oceania",
+    "capitals": [
+      "Palikir"
+    ]
+  },
+  {
+    "code": "MD",
+    "codeThree": "MDA",
+    "name": "Moldova",
+    "region": "Europe",
+    "capitals": [
+      "Chișinău"
+    ]
+  },
+  {
+    "code": "MC",
+    "codeThree": "MCO",
+    "name": "Monaco",
+    "region": "Europe",
+    "capitals": [
+      "Monaco"
+    ]
+  },
+  {
+    "code": "MN",
+    "codeThree": "MNG",
+    "name": "Mongolia",
+    "region": "Asia",
+    "capitals": [
+      "Ulan Bator"
+    ]
+  },
+  {
+    "code": "ME",
+    "codeThree": "MNE",
+    "name": "Montenegro",
+    "region": "Europe",
+    "capitals": [
+      "Podgorica"
+    ]
+  },
+  {
+    "code": "MA",
+    "codeThree": "MAR",
+    "name": "Morocco",
+    "region": "Africa",
+    "capitals": [
+      "Rabat"
+    ]
+  },
+  {
+    "code": "MZ",
+    "codeThree": "MOZ",
+    "name": "Mozambique",
+    "region": "Africa",
+    "capitals": [
+      "Maputo"
+    ]
+  },
+  {
+    "code": "MM",
+    "codeThree": "MMR",
+    "name": "Myanmar",
+    "region": "Asia",
+    "capitals": [
+      "Naypyidaw"
+    ]
+  },
+  {
+    "code": "NA",
+    "codeThree": "NAM",
+    "name": "Namibia",
+    "region": "Africa",
+    "capitals": [
+      "Windhoek"
+    ]
+  },
+  {
+    "code": "NR",
+    "codeThree": "NRU",
+    "name": "Nauru",
+    "region": "Oceania",
+    "capitals": [
+      "Yaren"
+    ]
+  },
+  {
+    "code": "NP",
+    "codeThree": "NPL",
+    "name": "Nepal",
+    "region": "Asia",
+    "capitals": [
+      "Kathmandu"
+    ]
+  },
+  {
+    "code": "NL",
+    "codeThree": "NLD",
+    "name": "Netherlands",
+    "region": "Europe",
+    "capitals": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "code": "NZ",
+    "codeThree": "NZL",
+    "name": "New Zealand",
+    "region": "Oceania",
+    "capitals": [
+      "Wellington"
+    ]
+  },
+  {
+    "code": "NI",
+    "codeThree": "NIC",
+    "name": "Nicaragua",
+    "region": "North America",
+    "capitals": [
+      "Managua"
+    ]
+  },
+  {
+    "code": "NE",
+    "codeThree": "NER",
+    "name": "Niger",
+    "region": "Africa",
+    "capitals": [
+      "Niamey"
+    ]
+  },
+  {
+    "code": "NG",
+    "codeThree": "NGA",
+    "name": "Nigeria",
+    "region": "Africa",
+    "capitals": [
+      "Abuja"
+    ]
+  },
+  {
+    "code": "KP",
+    "codeThree": "PRK",
+    "name": "North Korea",
+    "region": "Asia",
+    "capitals": [
+      "Pyongyang"
+    ]
+  },
+  {
+    "code": "MK",
+    "codeThree": "MKD",
+    "name": "North Macedonia",
+    "region": "Europe",
+    "capitals": [
+      "Skopje"
+    ]
+  },
+  {
+    "code": "NO",
+    "codeThree": "NOR",
+    "name": "Norway",
+    "region": "Europe",
+    "capitals": [
+      "Oslo"
+    ]
+  },
+  {
+    "code": "OM",
+    "codeThree": "OMN",
+    "name": "Oman",
+    "region": "Asia",
+    "capitals": [
+      "Muscat"
+    ]
+  },
+  {
+    "code": "PK",
+    "codeThree": "PAK",
+    "name": "Pakistan",
+    "region": "Asia",
+    "capitals": [
+      "Islamabad"
+    ]
+  },
+  {
+    "code": "PW",
+    "codeThree": "PLW",
+    "name": "Palau",
+    "region": "Oceania",
+    "capitals": [
+      "Ngerulmud"
+    ]
+  },
+  {
+    "code": "PS",
+    "codeThree": "PSE",
+    "name": "Palestine",
+    "region": "Asia",
+    "capitals": [
+      "Ramallah"
+    ]
+  },
+  {
+    "code": "PA",
+    "codeThree": "PAN",
+    "name": "Panama",
+    "region": "North America",
+    "capitals": [
+      "Panama City"
+    ]
+  },
+  {
+    "code": "PG",
+    "codeThree": "PNG",
+    "name": "Papua New Guinea",
+    "region": "Oceania",
+    "capitals": [
+      "Port Moresby"
+    ]
+  },
+  {
+    "code": "PY",
+    "codeThree": "PRY",
+    "name": "Paraguay",
+    "region": "South America",
+    "capitals": [
+      "Asunción"
+    ]
+  },
+  {
+    "code": "PE",
+    "codeThree": "PER",
+    "name": "Peru",
+    "region": "South America",
+    "capitals": [
+      "Lima"
+    ]
+  },
+  {
+    "code": "PH",
+    "codeThree": "PHL",
+    "name": "Philippines",
+    "region": "Asia",
+    "capitals": [
+      "Manila"
+    ]
+  },
+  {
+    "code": "PL",
+    "codeThree": "POL",
+    "name": "Poland",
+    "region": "Europe",
+    "capitals": [
+      "Warsaw"
+    ]
+  },
+  {
+    "code": "PT",
+    "codeThree": "PRT",
+    "name": "Portugal",
+    "region": "Europe",
+    "capitals": [
+      "Lisbon"
+    ]
+  },
+  {
+    "code": "QA",
+    "codeThree": "QAT",
+    "name": "Qatar",
+    "region": "Asia",
+    "capitals": [
+      "Doha"
+    ]
+  },
+  {
+    "code": "RO",
+    "codeThree": "ROU",
+    "name": "Romania",
+    "region": "Europe",
+    "capitals": [
+      "Bucharest"
+    ]
+  },
+  {
+    "code": "RU",
+    "codeThree": "RUS",
+    "name": "Russia",
+    "region": "Europe",
+    "capitals": [
+      "Moscow"
+    ]
+  },
+  {
+    "code": "RW",
+    "codeThree": "RWA",
+    "name": "Rwanda",
+    "region": "Africa",
+    "capitals": [
+      "Kigali"
+    ]
+  },
+  {
+    "code": "KN",
+    "codeThree": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "region": "North America",
+    "capitals": [
+      "Basseterre"
+    ]
+  },
+  {
+    "code": "LC",
+    "codeThree": "LCA",
+    "name": "Saint Lucia",
+    "region": "North America",
+    "capitals": [
+      "Castries"
+    ]
+  },
+  {
+    "code": "VC",
+    "codeThree": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "region": "North America",
+    "capitals": [
+      "Kingstown"
+    ]
+  },
+  {
+    "code": "WS",
+    "codeThree": "WSM",
+    "name": "Samoa",
+    "region": "Oceania",
+    "capitals": [
+      "Apia"
+    ]
+  },
+  {
+    "code": "SM",
+    "codeThree": "SMR",
+    "name": "San Marino",
+    "region": "Europe",
+    "capitals": [
+      "City of San Marino"
+    ]
+  },
+  {
+    "code": "SA",
+    "codeThree": "SAU",
+    "name": "Saudi Arabia",
+    "region": "Asia",
+    "capitals": [
+      "Riyadh"
+    ]
+  },
+  {
+    "code": "SN",
+    "codeThree": "SEN",
+    "name": "Senegal",
+    "region": "Africa",
+    "capitals": [
+      "Dakar"
+    ]
+  },
+  {
+    "code": "RS",
+    "codeThree": "SRB",
+    "name": "Serbia",
+    "region": "Europe",
+    "capitals": [
+      "Belgrade"
+    ]
+  },
+  {
+    "code": "SC",
+    "codeThree": "SYC",
+    "name": "Seychelles",
+    "region": "Africa",
+    "capitals": [
+      "Victoria"
+    ]
+  },
+  {
+    "code": "SL",
+    "codeThree": "SLE",
+    "name": "Sierra Leone",
+    "region": "Africa",
+    "capitals": [
+      "Freetown"
+    ]
+  },
+  {
+    "code": "SG",
+    "codeThree": "SGP",
+    "name": "Singapore",
+    "region": "Asia",
+    "capitals": [
+      "Singapore"
+    ]
+  },
+  {
+    "code": "SK",
+    "codeThree": "SVK",
+    "name": "Slovakia",
+    "region": "Europe",
+    "capitals": [
+      "Bratislava"
+    ]
+  },
+  {
+    "code": "SI",
+    "codeThree": "SVN",
+    "name": "Slovenia",
+    "region": "Europe",
+    "capitals": [
+      "Ljubljana"
+    ]
+  },
+  {
+    "code": "SB",
+    "codeThree": "SLB",
+    "name": "Solomon Islands",
+    "region": "Oceania",
+    "capitals": [
+      "Honiara"
+    ]
+  },
+  {
+    "code": "SO",
+    "codeThree": "SOM",
+    "name": "Somalia",
+    "region": "Africa",
+    "capitals": [
+      "Mogadishu"
+    ]
+  },
+  {
+    "code": "ZA",
+    "codeThree": "ZAF",
+    "name": "South Africa",
+    "region": "Africa",
+    "capitals": [
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+    ]
+  },
+  {
+    "code": "KR",
+    "codeThree": "KOR",
+    "name": "South Korea",
+    "region": "Asia",
+    "capitals": [
+      "Seoul"
+    ]
+  },
+  {
+    "code": "SS",
+    "codeThree": "SSD",
+    "name": "South Sudan",
+    "region": "Africa",
+    "capitals": [
+      "Juba"
+    ]
+  },
+  {
+    "code": "ES",
+    "codeThree": "ESP",
+    "name": "Spain",
+    "region": "Europe",
+    "capitals": [
+      "Madrid"
+    ]
+  },
+  {
+    "code": "LK",
+    "codeThree": "LKA",
+    "name": "Sri Lanka",
+    "region": "Asia",
+    "capitals": [
+      "Colombo"
+    ]
+  },
+  {
+    "code": "SD",
+    "codeThree": "SDN",
+    "name": "Sudan",
+    "region": "Africa",
+    "capitals": [
+      "Khartoum"
+    ]
+  },
+  {
+    "code": "SR",
+    "codeThree": "SUR",
+    "name": "Suriname",
+    "region": "South America",
+    "capitals": [
+      "Paramaribo"
+    ]
+  },
+  {
+    "code": "SE",
+    "codeThree": "SWE",
+    "name": "Sweden",
+    "region": "Europe",
+    "capitals": [
+      "Stockholm"
+    ]
+  },
+  {
+    "code": "CH",
+    "codeThree": "CHE",
+    "name": "Switzerland",
+    "region": "Europe",
+    "capitals": [
+      "Bern"
+    ]
+  },
+  {
+    "code": "SY",
+    "codeThree": "SYR",
+    "name": "Syria",
+    "region": "Asia",
+    "capitals": [
+      "Damascus"
+    ]
+  },
+  {
+    "code": "ST",
+    "codeThree": "STP",
+    "name": "São Tomé and Príncipe",
+    "region": "Africa",
+    "capitals": [
+      "São Tomé"
+    ]
+  },
+  {
+    "code": "TJ",
+    "codeThree": "TJK",
+    "name": "Tajikistan",
+    "region": "Asia",
+    "capitals": [
+      "Dushanbe"
+    ]
+  },
+  {
+    "code": "TZ",
+    "codeThree": "TZA",
+    "name": "Tanzania",
+    "region": "Africa",
+    "capitals": [
+      "Dodoma"
+    ]
+  },
+  {
+    "code": "TH",
+    "codeThree": "THA",
+    "name": "Thailand",
+    "region": "Asia",
+    "capitals": [
+      "Bangkok"
+    ]
+  },
+  {
+    "code": "TL",
+    "codeThree": "TLS",
+    "name": "Timor-Leste",
+    "region": "Asia",
+    "capitals": [
+      "Dili"
+    ]
+  },
+  {
+    "code": "TG",
+    "codeThree": "TGO",
+    "name": "Togo",
+    "region": "Africa",
+    "capitals": [
+      "Lomé"
+    ]
+  },
+  {
+    "code": "TO",
+    "codeThree": "TON",
+    "name": "Tonga",
+    "region": "Oceania",
+    "capitals": [
+      "Nuku'alofa"
+    ]
+  },
+  {
+    "code": "TT",
+    "codeThree": "TTO",
+    "name": "Trinidad and Tobago",
+    "region": "North America",
+    "capitals": [
+      "Port of Spain"
+    ]
+  },
+  {
+    "code": "TN",
+    "codeThree": "TUN",
+    "name": "Tunisia",
+    "region": "Africa",
+    "capitals": [
+      "Tunis"
+    ]
+  },
+  {
+    "code": "TM",
+    "codeThree": "TKM",
+    "name": "Turkmenistan",
+    "region": "Asia",
+    "capitals": [
+      "Ashgabat"
+    ]
+  },
+  {
+    "code": "TV",
+    "codeThree": "TUV",
+    "name": "Tuvalu",
+    "region": "Oceania",
+    "capitals": [
+      "Funafuti"
+    ]
+  },
+  {
+    "code": "TR",
+    "codeThree": "TUR",
+    "name": "Türkiye",
+    "region": "Asia",
+    "capitals": [
+      "Ankara"
+    ]
+  },
+  {
+    "code": "UG",
+    "codeThree": "UGA",
+    "name": "Uganda",
+    "region": "Africa",
+    "capitals": [
+      "Kampala"
+    ]
+  },
+  {
+    "code": "UA",
+    "codeThree": "UKR",
+    "name": "Ukraine",
+    "region": "Europe",
+    "capitals": [
+      "Kyiv"
+    ]
+  },
+  {
+    "code": "AE",
+    "codeThree": "ARE",
+    "name": "United Arab Emirates",
+    "region": "Asia",
+    "capitals": [
+      "Abu Dhabi"
+    ]
+  },
+  {
+    "code": "GB",
+    "codeThree": "GBR",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "capitals": [
+      "London"
+    ]
+  },
+  {
+    "code": "US",
+    "codeThree": "USA",
+    "name": "United States",
+    "region": "North America",
+    "capitals": [
+      "Washington D.C."
+    ]
+  },
+  {
+    "code": "UY",
+    "codeThree": "URY",
+    "name": "Uruguay",
+    "region": "South America",
+    "capitals": [
+      "Montevideo"
+    ]
+  },
+  {
+    "code": "UZ",
+    "codeThree": "UZB",
+    "name": "Uzbekistan",
+    "region": "Asia",
+    "capitals": [
+      "Tashkent"
+    ]
+  },
+  {
+    "code": "VU",
+    "codeThree": "VUT",
+    "name": "Vanuatu",
+    "region": "Oceania",
+    "capitals": [
+      "Port Vila"
+    ]
+  },
+  {
+    "code": "VA",
+    "codeThree": "VAT",
+    "name": "Vatican City",
+    "region": "Europe",
+    "capitals": [
+      "Vatican City"
+    ]
+  },
+  {
+    "code": "VE",
+    "codeThree": "VEN",
+    "name": "Venezuela",
+    "region": "South America",
+    "capitals": [
+      "Caracas"
+    ]
+  },
+  {
+    "code": "VN",
+    "codeThree": "VNM",
+    "name": "Vietnam",
+    "region": "Asia",
+    "capitals": [
+      "Hanoi"
+    ]
+  },
+  {
+    "code": "YE",
+    "codeThree": "YEM",
+    "name": "Yemen",
+    "region": "Asia",
+    "capitals": [
+      "Sana'a"
+    ]
+  },
+  {
+    "code": "ZM",
+    "codeThree": "ZMB",
+    "name": "Zambia",
+    "region": "Africa",
+    "capitals": [
+      "Lusaka"
+    ]
+  },
+  {
+    "code": "ZW",
+    "codeThree": "ZWE",
+    "name": "Zimbabwe",
+    "region": "Africa",
+    "capitals": [
+      "Harare"
+    ]
+  }
+]
